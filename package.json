@@ -12,7 +12,10 @@
 		"dev": "tsc -p tsconfig.build.json --watch",
 		"lint:raw": "eslint",
 		"lint": "run lint:raw .",
-		"test": "vitest --run"
+		"test": "vitest run",
+		"test:watch": "vitest",
+		"test:coverage": "vitest run --coverage",
+		"test:types": "tsc -p tsconfig.json --noEmit"
 	},
 	"license": "MIT",
 	"repository": {
@@ -30,6 +33,7 @@
 	"devDependencies": {
 		"@companion-module/tools": "^3.2.2",
 		"@types/node": "^26.6.12",
+		"@vitest/coverage-v8": "5.1.2",
 		"eslint": "^10.17.0",
 		"husky": "^9.1.7",
 		"lint-staged": "^17.7.0",
